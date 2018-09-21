@@ -11,11 +11,13 @@ findmnt [options] [--source] device [--target] mountpoint
 Description
 
  findmnt will list all mounted filesytems or search for a filesystem. The findmnt command is able to search in /etc/fstab, /etc/fstab.d, /etc/mtab or /proc/self/mountinfo. If device or mountpoint is not given, all filesystems are shown.
-The command prints all mounted filesystems in the tree-like format by default.
+The command prints all png mounted filesystems in the tree-like format by default.
 
 OPTIONS:
 -r, --raw
 Use raw output format.
+
+
 
 -t, --types list
 Used to limit the set of printed filesystems. More than one type may be specified in a comma-separated list. The list of filesystem types can be prefixed with no to specify the filesystem types on which no action should be taken. For more details see mount(8).
