@@ -32,4 +32,6 @@ Explicitly define the mount target (mountpoint directory).
 
 s, --fstab
 Search in /etc/fstab and /etc/fstab.d. The output is in the list format (see --list).
+https://github.com/kirtikhanapure/Unix-and-Shell-Programming-16CS33/blob/master/Screenshot%20(4).png
+
 
