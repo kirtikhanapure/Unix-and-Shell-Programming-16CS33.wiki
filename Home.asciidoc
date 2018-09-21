@@ -23,8 +23,11 @@ Used to limit the set of printed filesystems. More than one type may be specifie
 -S, --source spec
 Explicitly define the mount source. Supported are device, LABEL= or UUID=.
 
+https://github.com/kirtikhanapure/Unix-and-Shell-Programming-16CS33/blob/master/Screenshot%20(2).png
+
 -T, --target dir
 Explicitly define the mount target (mountpoint directory).
 
 s, --fstab
 Search in /etc/fstab and /etc/fstab.d. The output is in the list format (see --list).
+
